@@ -12,13 +12,17 @@ models:
       materialized: table
       state:
         lag_tolerance: 0s
+        ignore_external_modifications: true
   - name: st_child
     config:
       materialized: table
       state:
         lag_tolerance: 24h
+        ignore_external_modifications: true
   - name: st_child_via_view
     config:
       materialized: table
       state:
         lag_tolerance: 24h
+        ignore_external_modifications: true
+
