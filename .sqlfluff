@@ -1,0 +1,6 @@
+[sqlfluff]
+dialect = snowflake
+templater = dbt
+
+[sqlfluff:rules:convention.casting_style]
+preferred_type_casting_style = cast
